@@ -1,0 +1,28 @@
+{
+  "name": "sistem-laundry-express-api",
+  "module": "src/app.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot run src/app.ts",
+    "dev:node": "tsx watch src/app.ts",
+    "start": "bun run src/app.ts",
+    "start:node": "tsx src/app.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.0.0",
+    "jose": "^6.2.15",
+    "mysql2": "^3.12.0",
+    "zod": "^3.24.1"
+  }
+}

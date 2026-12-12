@@ -1,0 +1,489 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h1ksx91kzw29aqaa96mwb0e",
+      "03h1ksx91qgo02qrrwmtlcw03",
+      "03h1ksx91qgo02qrrwvdjv2sy",
+      "03h1ksx91vxyv4hdqemgaspes",
+      "03h1ksx921byvv7mbgb6vioyu"
+    ],
+    "relationshipIds": [
+      "03h1ksx926xbiubvptgjbgall",
+      "03h1ksx926xbiubvptjhrey0f",
+      "03h1ksx926xbiubvptkl1h19t",
+      "03h1ksx926xbiubvptmvvnqei"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "03h1ksx91kzw29aqaa96mwb0e": {
+        "id": "03h1ksx91kzw29aqaa96mwb0e",
+        "name": "pelanggan",
+        "comment": "",
+        "columnIds": [
+          "03h1ksx91kzw29aqaac6bgolp",
+          "03h1ksx91kzw29aqaacz3zj4r",
+          "03h1ksx91kzw29aqaafzdi132",
+          "03h1ksx91qgo02qrrwkvlqghv"
+        ],
+        "ui": {
+          "x": 50,
+          "y": 50,
+          "color": ""
+        }
+      },
+      "03h1ksx91qgo02qrrwmtlcw03": {
+        "id": "03h1ksx91qgo02qrrwmtlcw03",
+        "name": "petugas",
+        "comment": "",
+        "columnIds": [
+          "03h1ksx91qgo02qrrwp35iqx2",
+          "03h1ksx91qgo02qrrwrt4oyp1",
+          "03h1ksx91qgo02qrrwt0jb9yj"
+        ],
+        "ui": {
+          "x": 50,
+          "y": 256,
+          "color": ""
+        }
+      },
+      "03h1ksx91qgo02qrrwvdjv2sy": {
+        "id": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "layanan",
+        "comment": "",
+        "columnIds": [
+          "03h1ksx91qgo02qrrwwgnax40",
+          "03h1ksx91qgo02qrrx0bw2iki",
+          "03h1ksx91vxyv4hdqeg7bzzan",
+          "03h1ksx91vxyv4hdqejfjytwq",
+          "03h1ksx91vxyv4hdqekv5ig1s"
+        ],
+        "ui": {
+          "x": 51,
+          "y": 438,
+          "color": ""
+        }
+      },
+      "03h1ksx91vxyv4hdqemgaspes": {
+        "id": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "pesanan",
+        "comment": "",
+        "columnIds": [
+          "03h1ksx91vxyv4hdqep1e0jkr",
+          "03h1ksx91vxyv4hdqeq0hcp6y",
+          "03h1ksx91vxyv4hdqesivtq06",
+          "03h1ksx91vxyv4hdqevfsr9lj",
+          "03h1ksx91vxyv4hdqevt6sv80",
+          "03h1ksx91vxyv4hdqeyp1geo3",
+          "03h1ksx91vxyv4hdqf0yq7obf",
+          "03h1ksx91vxyv4hdqf23ik5as",
+          "03h1ksx91vxyv4hdqf3haq87a",
+          "03h1ksx91vxyv4hdqf5pxedaz",
+          "03h1ksx91vxyv4hdqf8wm580h",
+          "03h1ksx921byvv7mbg90rlpbd"
+        ],
+        "ui": {
+          "x": 621,
+          "y": 160,
+          "color": ""
+        }
+      },
+      "03h1ksx921byvv7mbgb6vioyu": {
+        "id": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "pembayaran",
+        "comment": "",
+        "columnIds": [
+          "03h1ksx921byvv7mbgdj4h6yz",
+          "03h1ksx921byvv7mbgff2cnzu",
+          "03h1ksx921byvv7mbghs0mca6",
+          "03h1ksx921byvv7mbgjj4opre",
+          "03h1ksx921byvv7mbglrnoqfi",
+          "03h1ksx921byvv7mbgn9vtnua"
+        ],
+        "ui": {
+          "x": 1273,
+          "y": 232,
+          "color": ""
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h1ksx91kzw29aqaac6bgolp": {
+        "id": "03h1ksx91kzw29aqaac6bgolp",
+        "tableId": "03h1ksx91kzw29aqaa96mwb0e",
+        "name": "id_pelanggan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 2
+      },
+      "03h1ksx91kzw29aqaacz3zj4r": {
+        "id": "03h1ksx91kzw29aqaacz3zj4r",
+        "tableId": "03h1ksx91kzw29aqaa96mwb0e",
+        "name": "nama",
+        "comment": "",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91kzw29aqaafzdi132": {
+        "id": "03h1ksx91kzw29aqaafzdi132",
+        "tableId": "03h1ksx91kzw29aqaa96mwb0e",
+        "name": "nomor_telepon",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91qgo02qrrwkvlqghv": {
+        "id": "03h1ksx91qgo02qrrwkvlqghv",
+        "tableId": "03h1ksx91kzw29aqaa96mwb0e",
+        "name": "alamat",
+        "comment": "",
+        "dataType": "varchar(255)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91qgo02qrrwp35iqx2": {
+        "id": "03h1ksx91qgo02qrrwp35iqx2",
+        "tableId": "03h1ksx91qgo02qrrwmtlcw03",
+        "name": "id_petugas",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 2
+      },
+      "03h1ksx91qgo02qrrwrt4oyp1": {
+        "id": "03h1ksx91qgo02qrrwrt4oyp1",
+        "tableId": "03h1ksx91qgo02qrrwmtlcw03",
+        "name": "nama",
+        "comment": "",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91qgo02qrrwt0jb9yj": {
+        "id": "03h1ksx91qgo02qrrwt0jb9yj",
+        "tableId": "03h1ksx91qgo02qrrwmtlcw03",
+        "name": "nomor_telepon",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91qgo02qrrwwgnax40": {
+        "id": "03h1ksx91qgo02qrrwwgnax40",
+        "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "id_layanan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 2
+      },
+      "03h1ksx91qgo02qrrx0bw2iki": {
+        "id": "03h1ksx91qgo02qrrx0bw2iki",
+        "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "nama_layanan",
+        "comment": "",
+        "dataType": "varchar(100)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqeg7bzzan": {
+        "id": "03h1ksx91vxyv4hdqeg7bzzan",
+        "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "durasi_hari",
+        "comment": "",
+        "dataType": "varchar(10)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91vxyv4hdqejfjytwq": {
+        "id": "03h1ksx91vxyv4hdqejfjytwq",
+        "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "satuan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91vxyv4hdqekv5ig1s": {
+        "id": "03h1ksx91vxyv4hdqekv5ig1s",
+        "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+        "name": "harga",
+        "comment": "",
+        "dataType": "decimal(10,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqep1e0jkr": {
+        "id": "03h1ksx91vxyv4hdqep1e0jkr",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "id_pesanan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 2
+      },
+      "03h1ksx91vxyv4hdqeq0hcp6y": {
+        "id": "03h1ksx91vxyv4hdqeq0hcp6y",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "id_pelanggan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqesivtq06": {
+        "id": "03h1ksx91vxyv4hdqesivtq06",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "id_petugas",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqevfsr9lj": {
+        "id": "03h1ksx91vxyv4hdqevfsr9lj",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "id_layanan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqevt6sv80": {
+        "id": "03h1ksx91vxyv4hdqevt6sv80",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "tanggal_masuk",
+        "comment": "",
+        "dataType": "timestamp",
+        "default": "current_timestamp",
+        "options": 0
+      },
+      "03h1ksx91vxyv4hdqeyp1geo3": {
+        "id": "03h1ksx91vxyv4hdqeyp1geo3",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "berat",
+        "comment": "",
+        "dataType": "decimal(10,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqf0yq7obf": {
+        "id": "03h1ksx91vxyv4hdqf0yq7obf",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "total_harga",
+        "comment": "",
+        "dataType": "decimal(10,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqf23ik5as": {
+        "id": "03h1ksx91vxyv4hdqf23ik5as",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "status_laundry",
+        "comment": "",
+        "dataType": "varchar(30)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx91vxyv4hdqf3haq87a": {
+        "id": "03h1ksx91vxyv4hdqf3haq87a",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "metode_penyerahan",
+        "comment": "",
+        "dataType": "varchar(30)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91vxyv4hdqf5pxedaz": {
+        "id": "03h1ksx91vxyv4hdqf5pxedaz",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "tanggal_selesai",
+        "comment": "",
+        "dataType": "timestamp",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx91vxyv4hdqf8wm580h": {
+        "id": "03h1ksx91vxyv4hdqf8wm580h",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "tanggal_target_selesai",
+        "comment": "",
+        "dataType": "timestamp",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx921byvv7mbg90rlpbd": {
+        "id": "03h1ksx921byvv7mbg90rlpbd",
+        "tableId": "03h1ksx91vxyv4hdqemgaspes",
+        "name": "catatan",
+        "comment": "",
+        "dataType": "text",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx921byvv7mbgdj4h6yz": {
+        "id": "03h1ksx921byvv7mbgdj4h6yz",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "id_pembayaran",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 2
+      },
+      "03h1ksx921byvv7mbgff2cnzu": {
+        "id": "03h1ksx921byvv7mbgff2cnzu",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "id_pesanan",
+        "comment": "",
+        "dataType": "varchar(20)",
+        "default": "",
+        "options": 12
+      },
+      "03h1ksx921byvv7mbghs0mca6": {
+        "id": "03h1ksx921byvv7mbghs0mca6",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "tanggal_bayar",
+        "comment": "",
+        "dataType": "timestamp",
+        "default": "current_timestamp",
+        "options": 0
+      },
+      "03h1ksx921byvv7mbgjj4opre": {
+        "id": "03h1ksx921byvv7mbgjj4opre",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "jumlah_bayar",
+        "comment": "",
+        "dataType": "decimal(10,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h1ksx921byvv7mbglrnoqfi": {
+        "id": "03h1ksx921byvv7mbglrnoqfi",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "metode_pembayaran",
+        "comment": "",
+        "dataType": "varchar(30)",
+        "default": "",
+        "options": 0
+      },
+      "03h1ksx921byvv7mbgn9vtnua": {
+        "id": "03h1ksx921byvv7mbgn9vtnua",
+        "tableId": "03h1ksx921byvv7mbgb6vioyu",
+        "name": "status_pembayaran",
+        "comment": "",
+        "dataType": "varchar(30)",
+        "default": "",
+        "options": 0
+      }
+    },
+    "relationshipEntities": {
+      "03h1ksx926xbiubvptgjbgall": {
+        "id": "03h1ksx926xbiubvptgjbgall",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h1ksx91kzw29aqaa96mwb0e",
+          "columnIds": [
+            "03h1ksx91kzw29aqaac6bgolp"
+          ]
+        },
+        "end": {
+          "tableId": "03h1ksx91vxyv4hdqemgaspes",
+          "columnIds": [
+            "03h1ksx91vxyv4hdqeq0hcp6y"
+          ]
+        }
+      },
+      "03h1ksx926xbiubvptjhrey0f": {
+        "id": "03h1ksx926xbiubvptjhrey0f",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h1ksx91qgo02qrrwmtlcw03",
+          "columnIds": [
+            "03h1ksx91qgo02qrrwp35iqx2"
+          ]
+        },
+        "end": {
+          "tableId": "03h1ksx91vxyv4hdqemgaspes",
+          "columnIds": [
+            "03h1ksx91vxyv4hdqesivtq06"
+          ]
+        }
+      },
+      "03h1ksx926xbiubvptkl1h19t": {
+        "id": "03h1ksx926xbiubvptkl1h19t",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h1ksx91qgo02qrrwvdjv2sy",
+          "columnIds": [
+            "03h1ksx91qgo02qrrwwgnax40"
+          ]
+        },
+        "end": {
+          "tableId": "03h1ksx91vxyv4hdqemgaspes",
+          "columnIds": [
+            "03h1ksx91vxyv4hdqevfsr9lj"
+          ]
+        }
+      },
+      "03h1ksx926xbiubvptmvvnqei": {
+        "id": "03h1ksx926xbiubvptmvvnqei",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h1ksx91vxyv4hdqemgaspes",
+          "columnIds": [
+            "03h1ksx91vxyv4hdqep1e0jkr"
+          ]
+        },
+        "end": {
+          "tableId": "03h1ksx921byvv7mbgb6vioyu",
+          "columnIds": [
+            "03h1ksx921byvv7mbgff2cnzu"
+          ]
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "info": {
+    "name": "laundry-express-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "REST API Sistem Manajemen & Transaksi Laundry Express - Manajemen Basis Data (MBD)."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000/api/v1" }
+  ],
+  "item": [
+    {
+      "name": "General",
+      "item": [
+        {
+          "name": "Root Health Check",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:3000/",
+            "description": "Mengecek apakah server Express berjalan dengan baik."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Layanan",
+      "item": [
+        {
+          "name": "Get Layanan",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/layanan",
+              "host": ["{{baseUrl}}"],
+              "path": ["layanan"]
+            },
+            "description": "Mengambil daftar katalog layanan laundry dari view_daftar_layanan."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Detail Layanan by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/layanan/LYN001",
+              "host": ["{{baseUrl}}"],
+              "path": ["layanan", "LYN001"]
+            },
+            "description": "Mengambil detail satu layanan berdasarkan ID layanan (contoh: LYN001)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Pelanggan",
+      "item": [
+        {
+          "name": "Get Pelanggan",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/pelanggan",
+              "host": ["{{baseUrl}}"],
+              "path": ["pelanggan"]
+            },
+            "description": "Mengambil daftar pelanggan dari view_daftar_pelanggan."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Detail Pelanggan by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/pelanggan/PEL001",
+              "host": ["{{baseUrl}}"],
+              "path": ["pelanggan", "PEL001"]
+            },
+            "description": "Mengambil detail data pelanggan berdasarkan ID pelanggan (contoh: PEL001)."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Get Admin",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin",
+              "host": ["{{baseUrl}}"],
+              "path": ["admin"]
+            },
+            "description": "Mengambil daftar admin dari view_daftar_petugas."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Detail Admin by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/admin/PET001",
+              "host": ["{{baseUrl}}"],
+              "path": ["admin", "PET001"]
+            },
+            "description": "Mengambil detail satu admin berdasarkan ID (contoh: PET001)."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
